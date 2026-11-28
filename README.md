@@ -25,18 +25,23 @@ detection engineering, and structured investigations.
 
 ## Project Status
 
-| Component | Status |
+| Milestone | Status |
 |---|---|
-| Workstation Preparation | Completed |
-| Virtual Infrastructure | Completed |
+| Host Workstation Preparation | Completed |
+| Virtual Infrastructure Deployment | Completed |
 | Network Configuration | Completed |
-| SIEM Deployment | Completed |
-| Endpoint Monitoring | Completed |
-| Security Telemetry Validation | Completed |
-| Technical Documentation | In Progress |
+| Wazuh SIEM Deployment | Completed |
+| Windows Endpoint Monitoring | Completed |
+| Sysmon Telemetry Integration | Completed |
+| Infrastructure Validation | Completed |
+| Architecture Documentation | Completed |
+| Technical Implementation Documentation | Completed |
+| Troubleshooting Documentation | Completed |
 | Security Investigations | Planned |
-| Custom Detection Engineering | Planned |
+| Detection Engineering | Planned |
+| Incident Response Simulations | Planned |
 | Security Automation | Planned |
+
 
 ---
 
