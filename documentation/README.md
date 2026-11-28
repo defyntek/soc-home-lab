@@ -86,3 +86,28 @@ as they are implemented and validated.
 - [Security Automation](../scripts/README.md)
 - [Evidence Management](../evidence/README.md)
 - [Security Reports](../reports/README.md)
+
+---
+
+
+## Troubleshooting and Infrastructure Validation
+
+Technical challenges encountered during
+infrastructure deployment have been documented
+to demonstrate structured troubleshooting,
+configuration recovery, and operational
+validation.
+
+| Document | Description |
+|---|---|
+| [Troubleshooting Overview](./troubleshooting/README.md) | Central troubleshooting case register |
+| [Windows VM Installation](./troubleshooting/windows-vm-installation.md) | Operating system deployment troubleshooting |
+| [Wazuh Agent Service](./troubleshooting/wazuh-agent-service.md) | Endpoint monitoring service troubleshooting |
+| [Network Connectivity](./troubleshooting/network-connectivity.md) | IP addressing and firewall troubleshooting |
+| [Network Segmentation](./troubleshooting/network-segmentation.md) | Infrastructure change assessment and rollback |
+| [Infrastructure Validation](./troubleshooting/infrastructure-validation.md) | Formal operational readiness assessment |
+| [Lessons Learned](./troubleshooting/lessons-learned.md) | Technical and professional development |
+
+These records distinguish confirmed findings,
+potential causes, corrective actions,
+validation results, and outstanding limitations.
