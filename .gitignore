@@ -1,0 +1,69 @@
+# ==========================================
+# DEFYNTEK | SOC Home Lab
+# Git Ignore Configuration
+# ==========================================
+
+# Credentials and sensitive configuration
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.key
+*.pem
+*.pfx
+*.p12
+*.kdbx
+id_rsa*
+id_ed25519*
+
+# Virtual machines and disk images
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.vbox
+*.vbox-prev
+*.ova
+*.ovf
+*.iso
+*.sav
+Snapshots/
+Virtual-Machines/
+ISO-Images/
+
+# Raw security logs and network captures
+*.log
+*.evtx
+*.pcap
+*.pcapng
+*.cap
+raw-logs/
+raw-evidence/
+malware-samples/
+
+# Python environments and cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Development environment
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files and backups
+*.tmp
+*.bak
+*.swp
+*.old
+*.zip
+*.7z
+*.tar.gz
