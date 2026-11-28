@@ -67,3 +67,26 @@ desktop.ini
 *.zip
 *.7z
 *.tar.gz
+
+# Wazuh authentication and sensitive files
+client.keys
+authd.pass
+*.password
+*.secret
+*.secrets
+
+# Certificates and credential stores
+*.pfx
+*.p12
+*.jks
+*.keystore
+
+# VirtualBox diagnostic files
+VBox.log*
+VBoxHardening.log*
+*.vbox-tmp
+
+# Unsanitized security evidence
+unsanitized/
+private-evidence/
+sensitive-data/
