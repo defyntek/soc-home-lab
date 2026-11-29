@@ -87,6 +87,14 @@ Monitoring validation must include service
 availability, agent connectivity, event
 collection, and centralized alert visibility.
 
+SIEM service startup failures should be
+investigated using service status and timeout
+diagnostics before modifying configuration.
+
+Successful service recovery does not necessarily
+establish the underlying root cause.
+
+
 ## 4. Endpoint Security and Telemetry
 
 ### Knowledge Developed
@@ -256,7 +264,8 @@ applied throughout the project:
 | TRB-001 | Windows VM installation failure | Resolved |
 | TRB-002 | Wazuh Agent restart failure | Resolved |
 | TRB-003 | Network connectivity and firewall restrictions | Resolved |
-| TRB-004 | Network segmentation and management connectivity failure | Rolled Back |
+| TRB-004 | Network segmentation and management connectivity failure | Rolled Back 
+| TRB-005 | Wazuh Manager startup timeout | Resolved ||
 | VAL-001 | Infrastructure operational validation | Completed |
 
 ## 11. Areas for Continued Development

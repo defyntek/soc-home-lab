@@ -20,6 +20,7 @@ decision-making.
 | TRB-002 | [Wazuh Agent Service](./wazuh-agent-service.md) | Resolved | Unconfirmed |
 | TRB-003 | [Network Connectivity and Firewall](./network-connectivity.md) | Resolved | Identified |
 | TRB-004 | [Network Segmentation](./network-segmentation.md) | Rolled Back | Unconfirmed |
+| TRB-005 | [Wazuh Manager Startup Timeout](./wazuh-manager-timeout.md) | Resolved | Unconfirmed |
 
 ## Validation and Professional Development
 
